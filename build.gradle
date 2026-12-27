@@ -37,7 +37,7 @@ dependencies {
     // Health, info and metrics endpoints.
     implementation 'org.springframework.boot:spring-boot-starter-actuator'
 
-    // Swagger UI / OpenAPI 3 for Spring MVC..
+    // Swagger UI / OpenAPI 3 for Spring MVC.
     implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:2.8.9'
 
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
