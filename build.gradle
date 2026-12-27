@@ -28,7 +28,7 @@ dependencyManagement {
 }
 
 dependencies {
-    // Spring MVC starter uses embedded Tomcat by default..
+    // Spring MVC starter uses embedded Tomcat by default.
     implementation 'org.springframework.boot:spring-boot-starter-web'
 
     // Spring Cloud core (no Eureka, no Gateway, no Config Server required).
